@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Dasar - Compiler &amp; Interpreter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrapper">
+
+    <!-- ===== JUDUL HALAMAN ===== -->
+    <header class="judul">
+        <h1>Compiler &amp; Interpreter</h1>
+        <p>Catatan belajar JavaScript dasar: bagaimana kode yang kita tulis dipahami oleh komputer.</p>
+    </header>
+
+
+    <!-- ===== 1. KENAPA PERLU PENERJEMAH ===== -->
+    <section class="materi">
+        <h2>1. Kenapa Perlu Penerjemah?</h2>
+        <p>
+            Komputer hanya mengerti <b>bahasa mesin</b> (deretan angka 0 dan 1).
+            Kode yang kita tulis, seperti JavaScript, Python, atau C, adalah bahasa yang mudah dibaca manusia.
+            Karena itu perlu <b>penerjemah</b> di antaranya. Ada dua jenis: <b>compiler</b> dan <b>interpreter</b>.
+        </p>
+
+        <div class="alur">
+            <div class="kotak-alur">Kode sumber<small>ditulis manusia</small></div>
+            <span class="panah">&rarr;</span>
+            <div class="kotak-alur penerjemah">Compiler atau Interpreter<small>penerjemah</small></div>
+            <span class="panah">&rarr;</span>
+            <div class="kotak-alur">Bahasa mesin<small>0 dan 1</small></div>
+            <span class="panah">&rarr;</span>
+            <div class="kotak-alur">CPU<small>menjalankan</small></div>
+        </div>
+    </section>
+
+
+    <!-- ===== 2. COMPILER ===== -->
+    <section class="materi">
+        <h2>2. Compiler</h2>
+        <p>
+            Seperti <b>menerjemahkan satu buku utuh</b> terlebih dahulu. Seluruh kode diterjemahkan
+            sekaligus menjadi sebuah program, baru setelah itu program dijalankan.
+        </p>
+
+        <div class="alur">
+            <div class="kotak-alur">Seluruh kode</div>
+            <span class="panah">&rarr;</span>
+            <div class="kotak-alur penerjemah">Compiler<small>terjemah semuanya</small></div>
+            <span class="panah">&rarr;</span>
+            <div class="kotak-alur">File program<small>misalnya .exe</small></div>
+            <span class="panah">&rarr;</span>
+            <div class="kotak-alur">Dijalankan</div>
+        </div>
+
+        <div class="tabel-wrap">
+            <table>
+                <thead>
+                    <tr><th>Kelebihan</th><th>Kekurangan</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Program berjalan cepat</td><td>Harus dikompilasi dulu setiap ada perubahan</td></tr>
+                    <tr><td>Error ketahuan sebelum program jalan</td><td>Prosesnya lebih lama saat mencoba-coba</td></tr>
+                    <tr><td>Hasilnya bisa dibagikan tanpa kode sumber</td><td>Hasil kompilasi terikat pada jenis komputer tertentu</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p><b>Contoh bahasa:</b> C, C++, Go, Rust.</p>
+    </section>
+
+
+    <!-- ===== 3. INTERPRETER ===== -->
+    <section class="materi">
+        <h2>3. Interpreter</h2>
+        <p>
+            Seperti <b>penerjemah simultan</b> dalam sebuah pidato. Kode dibaca dan dijalankan
+            <b>baris demi baris</b> saat itu juga, tanpa membuat file program terlebih dahulu.
+        </p>
+
+        <div class="alur">
+            <div class="kotak-alur">Satu baris kode</div>
+            <span class="panah">&rarr;</span>
+            <div class="kotak-alur penerjemah">Interpreter<small>terjemah per baris</small></div>
+            <span class="panah">&rarr;</span>
+            <div class="kotak-alur">Langsung dijalankan</div>
+        </div>
+
+        <div class="tabel-wrap">
+            <table>
+                <thead>
+                    <tr><th>Kelebihan</th><th>Kekurangan</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Langsung bisa dicoba, tanpa tahap kompilasi</td><td>Umumnya lebih lambat dibanding hasil kompilasi</td></tr>
+                    <tr><td>Mudah dipakai untuk belajar dan mencari kesalahan</td><td>Error baru ketahuan saat baris itu dijalankan</td></tr>
+                    <tr><td>Bisa berjalan di berbagai komputer selama ada interpreter-nya</td><td>Butuh interpreter terpasang di komputer pengguna</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p><b>Contoh bahasa:</b> Python, Ruby, PHP, dan JavaScript.</p>
+    </section>
+
+
+    <!-- ===== 4. PERBANDINGAN ===== -->
+    <section class="materi">
+        <h2>4. Perbandingan</h2>
+        <div class="tabel-wrap">
+            <table>
+                <thead>
+                    <tr><th></th><th>Compiler</th><th>Interpreter</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Cara kerja</td><td>Menerjemahkan seluruh kode sekaligus</td><td>Menerjemahkan dan menjalankan baris demi baris</td></tr>
+                    <tr><td>Hasil</td><td>File program terpisah</td><td>Langsung dijalankan</td></tr>
+                    <tr><td>Kecepatan jalan</td><td>Lebih cepat</td><td>Lebih lambat</td></tr>
+                    <tr><td>Saat ada error</td><td>Program tidak jalan sama sekali</td><td>Berjalan sampai baris yang error</td></tr>
+                    <tr><td>Contoh</td><td>C, C++, Go, Rust</td><td>Python, Ruby, PHP</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+
+    <!-- ===== 5. SIMULASI ===== -->
+    <section class="materi">
+        <h2>5. Simulasi: Ada Error di Baris 3</h2>
+        <p>
+            Program di bawah punya <b>kesalahan di baris 3</b> (kurung penutup hilang).
+            Klik tombolnya untuk melihat perbedaan cara kerja keduanya.
+        </p>
+
+<pre><code>1  console.log("Halo");
+2  console.log("Belajar JavaScript");
+3  console.log("Selesai"             &lt;-- kurung tutup hilang
+4  console.log("Baris 4");</code></pre>
+
+        <p>
+            <button type="button" class="tombol" id="btn-interpreter">Jalankan dengan Interpreter</button>
+            <button type="button" class="tombol" id="btn-compiler">Jalankan dengan Compiler</button>
+            <button type="button" class="tombol tombol-reset" id="btn-reset">Ulangi</button>
+        </p>
+
+        <div class="baris">
+            <div class="demo">
+                <span class="label">interpreter</span>
+                <div class="layar" id="layar-interpreter"></div>
+            </div>
+            <div class="demo">
+                <span class="label">compiler</span>
+                <div class="layar" id="layar-compiler"></div>
+            </div>
+        </div>
+
+        <p class="catatan">
+            <b>Perbedaannya:</b> interpreter sempat menampilkan baris 1 dan 2 sebelum berhenti di error.
+            Compiler memeriksa semuanya lebih dulu, jadi tidak ada yang ditampilkan sama sekali.
+        </p>
+    </section>
+
+
+    <!-- ===== 6. JAVASCRIPT ===== -->
+    <section class="materi">
+        <h2>6. Bagaimana dengan JavaScript?</h2>
+        <p>
+            JavaScript secara tradisional disebut bahasa <b>interpreted</b>. Namun browser modern
+            memakai gabungan keduanya yang disebut <b>JIT (Just-In-Time) compilation</b>:
+            kode dijalankan langsung seperti interpreter, sementara bagian yang sering dipakai
+            dikompilasi saat itu juga supaya lebih cepat.
+        </p>
+        <p>
+            Yang menjalankan JavaScript disebut <b>JavaScript engine</b>.
+        </p>
+
+        <div class="tabel-wrap">
+            <table>
+                <thead>
+                    <tr><th>Engine</th><th>Dipakai di</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>V8</td><td>Google Chrome, Microsoft Edge, dan Node.js</td></tr>
+                    <tr><td>SpiderMonkey</td><td>Mozilla Firefox</td></tr>
+                    <tr><td>JavaScriptCore</td><td>Safari</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p class="catatan">
+            Jadi "compiled atau interpreted" sebenarnya <b>bergantung pada implementasinya</b>,
+            bukan hanya pada bahasanya. Banyak bahasa modern (termasuk Python) memakai campuran keduanya.
+        </p>
+    </section>
+
+
+    <!-- ===== 7. MENCOBA JAVASCRIPT ===== -->
+    <section class="materi">
+        <h2>7. Mencoba JavaScript</h2>
+
+        <h3>Cara 1: Console browser</h3>
+        <p>Tekan <b>F12</b> di Chrome, buka tab <b>Console</b>, lalu ketik:</p>
+<pre><code>console.log("Halo Dunia");</code></pre>
+        <p>Tekan Enter, dan interpreter langsung menjalankannya.</p>
+
+        <h3>Cara 2: File script.js</h3>
+        <p>Tulis kode di file terpisah, lalu panggil dari HTML, biasanya di akhir <code>&lt;body&gt;</code>:</p>
+<pre><code>&lt;script src="script.js"&gt;&lt;/script&gt;</code></pre>
+        <p>
+            Halaman ini memakainya. Buka Console (F12) dan kamu akan melihat pesan dari
+            <code>script.js</code>.
+        </p>
+
+        <h3>Cara 3: Node.js</h3>
+        <p>Menjalankan JavaScript di luar browser, lewat terminal:</p>
+<pre><code>node script.js</code></pre>
+    </section>
+
+
+    <!-- ===== 8. KESIMPULAN ===== -->
+    <section class="materi">
+        <h2>8. Kesimpulan</h2>
+        <ul>
+            <li>Komputer hanya mengerti bahasa mesin, jadi kode butuh penerjemah.</li>
+            <li><b>Compiler</b> menerjemahkan seluruh kode sekaligus menjadi program, hasilnya cepat.</li>
+            <li><b>Interpreter</b> menerjemahkan dan menjalankan baris demi baris, mudah untuk belajar.</li>
+            <li>Compiler menolak menjalankan program yang ada error, interpreter berjalan sampai baris yang error.</li>
+            <li>JavaScript dijalankan oleh engine seperti V8 yang memakai gabungan interpreter dan compiler (JIT).</li>
+            <li>JavaScript bisa dijalankan di browser dan di Node.js.</li>
+        </ul>
+    </section>
+
+</div>
+
+<!-- script dipanggil di akhir body agar seluruh elemen halaman sudah ada -->
+<script src="script.js"></script>
+</body>
+</html>
